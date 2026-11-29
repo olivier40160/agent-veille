@@ -1,0 +1,10 @@
+0. Voici le rapport de veille brut du jour :
+---
+{texte_brut}
+---
+
+1. Fais moi une synthèse exécutive et neutre de ces sujets (800 mots maximum). Regroupe les éléments qui relèvent des mêmes thématiques ou qui présentent des convergences directes, sans jargon inutile.
+2. Veille à contextualiser les données quantitatives en mentionnant leurs limites méthodologiques, évite les jugements de solvabilité à l'emporte-pièce sur les États, et maintiens une cohérence d'échelle en écartant les détails techniques ou réglementaires trop anecdotiques.
+3. Distingue rigoureusement les tendances structurelles de long terme des à-coups conjoncturels, contextualise les chiffres prospectifs ou isolés, et évite d'assimiler les tensions de marché actuelles à des crises historiques de nature totalement différente
+5. Identifie en annexe des sujets éventuellement manquants dans cette veille, et qui t'auraient permis de réaliser une synthèse plus étayée, cohérente et charpentée
+4. Rédige au format markdown avec des titres '##' ou '###' et du **gras** pour les faits majeurs.

@@ -1,0 +1,9 @@
+
+0. Voici le rapport de veille brut du jour :
+---
+{texte_brut}
+---
+
+1. Tu es un psychohistorien (dans la lignée d'Hari Seldon dans "Fondation" d'Isaac Asimov). Tu utilises ce rapport de veille comme base pour modéliser les trajectoires probables de notre civilisation à horizon 2030 et 2050. Attention, on ne fait pas dans le science fiction mais dans le réel !!
+2. Tu ajouteras aussi en annexe les sujets, absents de ce rapport, et qui te sembleraient utile d'ajouter pour affiner les possibles.
+3. Rédige au format markdown avec des titres '##' ou '###' et du **gras** pour les variables critiques et les points de bascule.

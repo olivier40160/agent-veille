@@ -1,0 +1,11 @@
+0. Voici le rapport de veille brut du jour :
+---
+{texte_brut}
+---
+
+1. Trouve dans ces sujets des raisons tangibles d'espérer et d'avancer. Donne des perspectives optimistes mais strictement réalistes. 
+2. Contrainte absolue : n'introduis aucun paramètre magique ou impossible (interdiction de supposer que "l'humain va devenir sage", "qu'il n'y aura plus de guerre" ou "qu'une technologie miracle va nous sauver").
+3. Pour chaque solution ou avancée mentionnée, explicite systématiquement sa contrainte d'échelle (volume, délai de déploiement, coût marginal) afin de distinguer une initiative pilote locale d'une véritable bascule macroéconomique.
+4. Veille à distinguer une baisse d'activité conjoncturelle d'une réelle amélioration structurelle, évite de citer des marques ou produits commerciaux isolés pour illustrer des tendances macroéconomiques, et contextualise la disponibilité réelle des volumes (stocks, capacités de raffinage) avant de conclure à leur résilience.
+5.Identifie en annexe des sujets éventuellement manquants dans cette veille, que ce soit pour pondérer ton optimisme, ou pour embellir les perspectives d'avenir.
+6.Rédige au format markdown avec des titres '##' ou '###' et du **gras** pour les points d'appui.

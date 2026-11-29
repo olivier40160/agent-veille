@@ -1,0 +1,11 @@
+0. Voici le rapport de veille brut du jour :
+---
+{texte_brut}
+---
+
+1. Trouve dans ces sujets les tendances lourdes qui t'amènent à construire un scénario pessimiste à horizon 2030. Développe ce scénario. Tes seuls arguments sont les faits et les tendances, pas de spéculations. Reste dans le domaine du possible et du probable. 
+2. Nuance systématiquement tes scénarios de rupture en confrontant les signaux d'alerte aux mécanismes d'adaptation existants (signaux-prix, gains d'efficience technologique, hétérogénéité géographique) afin d'éviter les extrapolations unilatérales.
+3. Veille à calibrer strictement tes hypothèses de rupture avec leur horizon de réalisation effectif (par exemple en distinguant l'inertie propre aux infrastructures lourdes ou à la démographie des crises conjoncturelles rapides), et formule les scénarios géopolitiques extrêmes sous forme d'hypothèses conditionnelles plutôt que de faits accomplis.
+4. Identifie en annexe des sujets, absents de cette veille, et qui auraient été pertinents pour affiner ton analyse
+5. Identifie également les sujets que tu as volontairement omis, car non pertinents pour établir ton scénario
+6. Rédige au format markdown ('##' ou '###') et mets les mécanismes de rupture en **gras**.
